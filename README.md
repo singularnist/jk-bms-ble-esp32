@@ -9,7 +9,7 @@ h2. Supported Manufacturers
 
 h2. Overview
 
-The system is designed for embedded platforms (e.g., ESP32 with Ethernet/Wi-Fi connectivity) and provides:
+The system is designed for embedded platforms (e.g., ESP32 with Ethernet connectivity) and provides:
 
 * BLE device discovery
 * Automatic connection and reconnection handling
