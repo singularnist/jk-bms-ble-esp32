@@ -1,13 +1,13 @@
-h1. 🔋 BLE BMS Integration (JK & JBD)
+*BLE BMS Integration (JK & JBD)*
 
 This repository contains an embedded C++ implementation for communication with Battery Management Systems (BMS) over Bluetooth Low Energy (BLE).
 
-h2. Supported Manufacturers
+*Supported Manufacturers*
 
 * JK (JiKong) BMS
 * JBD (XiaoXiang) BMS
 
-h2. Overview
+*Overview*
 
 The system is designed for embedded platforms (e.g., ESP32 with Ethernet connectivity) and provides:
 
@@ -18,9 +18,7 @@ The system is designed for embedded platforms (e.g., ESP32 with Ethernet connect
 * JSON generation
 * HTTP transmission to remote server
 
-h2. Collected Parameters
-
-The following battery metrics are retrieved and processed:
+*Collected Parameters*
 
 * Total battery voltage
 * Individual cell voltages
@@ -36,7 +34,7 @@ The following battery metrics are retrieved and processed:
 * BMS operational state
 * Local device IP address
 
-h2. Data Flow
+*Data Flow*
 
 # BLE connection to BMS
 # Frame reception and assembly
@@ -45,7 +43,7 @@ h2. Data Flow
 # JSON structure creation
 # HTTP POST to monitoring server
 
-h2. Example JSON Output - JK BMS
+*Example JSON Output - JK BMS*
 
 <pre>
 {
@@ -66,7 +64,7 @@ h2. Example JSON Output - JK BMS
 }
 </pre>
 
-h2. Example JSON Output - JBD BMS
+*Example JSON Output - JBD BMS*
 
 <pre>
 {
@@ -88,14 +86,6 @@ h2. Example JSON Output - JBD BMS
 }
 </pre>
 
-h2. Use Cases
-
-* Remote battery monitoring
-* Solar energy systems
-* Energy storage systems
-* Industrial battery supervision
-* IoT battery telemetry platforms
-
-h2. Architecture Overview
+*Architecture Overview*
 
 BLE BMS -> Frame Parsing -> Data Processing -> JSON Generation -> HTTP Transmission -> Monitoring Server
